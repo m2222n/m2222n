@@ -161,58 +161,71 @@
 </details>
 
 ### [AI_agent - 투자 질의응답 챗봇 (ETF + 주식)](https://github.com/m2222n/AI_agent)
-> KRX 전종목 데이터 기반 LangGraph 에이전트 + 하이브리드 검색 금융 질의응답 SaaS — 한국투자증권 실시간 시세 + 가상투자 ([Demo](https://radiant-abundance-production-bdf0.up.railway.app))
+> KRX 전종목 데이터 기반 LangGraph 에이전트 + 하이브리드 검색 금융 질의응답 웹앱 — 매일 자동 수집 + 8탭 분석 + 가상투자 ([Demo](https://radiant-abundance-production-bdf0.up.railway.app) · [개발 기록](https://m2222n.tistory.com/58))
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=chainlink&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=chainlink&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-00A3E0?style=flat)
+![Kiwi](https://img.shields.io/badge/Kiwi-BM25-6DB33F?style=flat)
 ![Cohere](https://img.shields.io/badge/Cohere-Rerank_v3.5-39594D?style=flat&logoColor=white)
+![RAGAS](https://img.shields.io/badge/RAGAS-평가-8A2BE2?style=flat)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat&logo=pwa&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat&logo=capacitor&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat&logo=railway&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-Alembic-D71F00?style=flat&logo=sqlalchemy&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![pykrx](https://img.shields.io/badge/pykrx-KRX_Data-blue?style=flat)
+![yfinance](https://img.shields.io/badge/yfinance-장중_시세-720E9E?style=flat)
 ![KIS](https://img.shields.io/badge/한국투자증권-OpenAPI-0046FF?style=flat)
+![dart-fss](https://img.shields.io/badge/dart--fss-OpenDart-003478?style=flat)
 ![matplotlib](https://img.shields.io/badge/matplotlib-11557c?style=flat&logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![Prophet](https://img.shields.io/badge/Prophet-시계열-005571?style=flat)
-![dart-fss](https://img.shields.io/badge/dart--fss-OpenDart-003478?style=flat)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
 
 <details>
 <summary>상세 내용</summary>
 
 **📊 성과**
-- pykrx 기반 KRX **1,088개** ETF + **주식 전종목** (~3,100) 일배치 자동 수집
-- **12년** 과거 데이터 백필 (2014~현재, **880만 행**, SQLite 1.8GB)
+- KRX **ETF 약 1,200개 + 주식 전종목**(약 2,800개) 종가를 매일 자동 수집 (GitHub Actions, 내 PC 불필요)
+- **12년치** 과거 시세 확보 (2014~현재, **약 910만 행**, SQLite 1.8GB) + 최근 10영업일 누락 자동 보충
 - LangGraph 에이전트 + **Function Calling 14개** 도구 (검색/비교/기술적 분석/재무제표/포트폴리오/가격 전망/뉴스 감성 등)
-- **SaaS 실배포**: FastAPI + Next.js 16 + Railway 2서비스 (Streamlit 프로토타입 → 웹앱 전환), 설치형 PWA
-- **한국투자증권 실시간 시세**: REST 현재가/호가(10단계) + WebSocket 체결 (yfinance → 종가 fallback)
-- **가상투자**: 1억 가상자금 모의 매매 + 평가손익 + 유저 랭킹 + 수익률 추이 + 라운드 결산
+- **웹앱 실배포·운영**: Streamlit 프로토타입 → FastAPI + Next.js 16 전환, Railway 2서비스, 설치형 PWA (2026-06 배포 후 계속 운영, 월 약 $9~10)
+- **SSE 스트리밍 채팅**: 질문 유형·도구 진행 상태 0.3~1.8초, 답변 첫 글자 2.4~4.7초 (운영 실측)
+- **8탭 분석 UI**: 종합 채팅/기술적 분석/재무제표/가격 전망/비교 분석/섹터 분석/뉴스/가상투자
+- **가상투자**: 1억 가상자금 모의 매매 + 평가손익 + 비중 차트 + 거래 통계(승률·손익비) + 배당 정산 + 수익률 추이 + 라운드 결산
 - **모델 라우팅**: 단순 질문 → GPT-4o-mini, 복잡 질문 → GPT-4o (API 비용 ~60% 절감) + 멀티 도구 병렬 호출(응답 ~50% 단축)
-- RAG **Hit Rate 100%** (192개 데이터셋, 11개 유형), RAGAS **F 0.69 / AR 0.75 / CR 0.85**
-- pytest **838개** 전체 통과 (단위 + E2E 통합 + API/인증/푸시/KIS)
-- **10종 matplotlib 차트**: 기술적 지표/비교 시계열/백테스트/재무제표/밸류에이션/장중 시세/섹터 개요·상세·추이/가상투자 수익률
-- **자동 수집 이중화**: GitHub Actions (deploy/ + DB Release) + Watchdog 검증 + macOS launchd
-- 코드 리팩토링: 4개 대형 모듈 → **22 서브모듈** 패키지 분리 (100% 역호환)
+- RAG **Hit Rate 100%** (192개 데이터셋, 11개 유형), RAGAS **F 0.69–0.99 / AR 0.75 / CR 0.85–1.0** (측정 회차·질문 유형에 따른 범위)
+- **임베딩 3종 정량 비교**(OpenAI small/large, BGE-M3): 임베딩 단독 MRR 0.49→0.87이지만 전체 파이프라인은 모두 1.0 → 가장 저렴한 small 유지
+- 테스트 **944개** (pytest 922 + Vitest 22) + GitHub Actions CI
+- **11종 matplotlib 차트**: 기술적 지표/비교 시계열/백테스트/재무제표/밸류에이션/장중 시세/섹터 개요·상세·추이/뉴스 감성/가상투자 수익률
+- **운영 자동화**: 일일 수집 → 검증(Watchdog) → 운영 DB 무중단 교체 → 서버 상태 감시·실패 시 이슈 자동 생성 (6개월간 수집 196회 중 177회 성공, 실패는 자동 감지)
+- **모바일 앱 시도**: Capacitor로 안드로이드/iOS 래핑, 에뮬레이터 동작·서명 빌드까지 진행 후 스토어 출시는 중단 (PWA로 대체)
 
 **🔑 핵심 기술**
 - **LangGraph 에이전트**: LLM 질문 분류(Structured Output) → Function Calling 14개 도구(병렬) → CoV 검증 → 조건부 재검색
 - **하이브리드 RAG**: FAISS(Dense) + Kiwi BM25(Sparse, pickle 캐싱) + RRF(70:30) + Cohere Rerank v3.5 + MMR(λ=0.7)
+- **검색 파이프라인**: 이름/접두어/별칭 매칭 → 벡터+키워드 검색 → RRF 결합 → Cohere Rerank → MMR 선택 (+ 투자설명서 PDF 청크 검색)
 - **Vector DB 듀얼 백엔드**: FAISS(기본) / Pinecone(선택), 실패 시 FAISS 자동 fallback
-- **검색 파이프라인**: 이름/접두어/별칭 매칭 → 벡터+키워드 검색 → RRF 결합 → Cohere Rerank → MMR 선택
 - **기술적 분석**: 11개 지표 (MA/RSI/MACD/볼린저/스토캐스틱/일목균형표/CCI/ADX/OBV/ATR/크로스) + matplotlib 3단 차트
 - **가격 전망**: 4축 종합 분석 (기술적+펀더멘털+Ridge회귀+Prophet 시계열, EMA 피처, Bootstrap CI, 시나리오별 확률)
-- **뉴스 감성 분석**: Google News RSS + 로컬 KR-FinBert-SC(선택적 설치, 비용 0) → GPT fallback (긍정/부정/중립/혼재)
-- **재무제표**: OpenDart 전종목 147,048건 백필 + 주간 자동 갱신
-- **SaaS 아키텍처**: FastAPI(/chat·/stream SSE + /tabs REST) + Next.js 16 + JWT 인증 + 유저별 저장(관심종목/이력/가상투자) + 웹 푸시(VAPID, 관심종목 급등/급락 알림)
+- **뉴스 감성 분석**: Google News RSS + GPT-4o-mini (긍정/부정/중립/혼재) + 일별 감성 시계열. 로컬 KR-FinBert-SC는 선택 설치
+- **재무제표**: OpenDart 전종목 과거 재무 데이터 147,048건 수집 + 주간 자동 갱신
+- **시세**: 운영은 yfinance 15분 지연 → 종가 순. 한국투자증권 실시간(REST 현재가·호가 10단계 + WebSocket 체결)은 구현했으나 해외 서버 IP 차단으로 로컬 전용
+- **웹앱 아키텍처**: FastAPI(/chat·/stream SSE + /tabs REST) + Next.js 16 + JWT 인증 + 유저별 저장(관심종목/이력/가상투자) + Alembic 마이그레이션 + 웹 푸시(VAPID, 구현 후 운영에서는 꺼 둠)
 - **할루시네이션 방지**: CoV 검증 + Structured Output + force_answer (증거 기반 강제 답변)
-- **데이터**: SQLite 12년 영구 보존 (WAL) + 유저 DB PostgreSQL 영구화 + 영속 볼륨(콜드스타트 제거) + GitHub Release DB
-- **7탭 UI**: 종합 채팅/기술적 분석/재무제표/가격 전망/비교 분석/섹터 분석/가상투자 + ~4,200종목 자동완성 + 관심종목(Watchlist) + 후속질문 버튼
+- **데이터**: SQLite 12년 영구 보존 (WAL) + 유저 DB PostgreSQL + 영속 볼륨 + GitHub Release로 DB 배포
 - **모니터링**: LangSmith 트레이싱 연동 (무료 5,000 traces/월)
 
-**📅 기간**: 2025.11 ~ 현재 (틈틈이 개발 중) | **역할**: AI 개발자 (단독)
+**📅 기간**: 2025.11 ~ 2026.12 (잠정 중단, 서비스는 운영 중) | **역할**: AI 개발자 (단독)
 
 </details>
 
