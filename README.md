@@ -85,23 +85,34 @@
 ## 🚀 프로젝트
 
 ### [3D_printer_automation - 3D프린터-로봇 연동 자동화 시스템](https://github.com/m2222n/3D_printer_automation) 🔒 Private (오리누 주식회사)
-> Formlabs Form 4 프린터 4대 실시간 모니터링 + 원격 제어 웹 플랫폼 + 3D 빈피킹 비전 시스템 + MaixCAM 엣지 AI (1인 풀스택 개발) | [factory.flickdone.com](https://factory.flickdone.com/) 📅 2026.02 ~ 현재
+> 3D프린팅 라인(프린터 4대 + 협동로봇)과 후가공 라인(3D 빈피킹 + 협동로봇)을 통합 제어·모니터링하는 공장 자동화 시스템 — 웹 플랫폼 + Depth 비전 AI + 로봇 연동 + 라인 MES 📅 2026.02 ~ 현재
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat&logo=socketdotio&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-Tunnel-F38020?style=flat&logo=cloudflare&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-11.3-003545?style=flat&logo=mariadb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![PointNet++](https://img.shields.io/badge/PointNet++-CAD_코드북-8A2BE2?style=flat)
+![YOLO](https://img.shields.io/badge/YOLO-Ultralytics-0078D4?style=flat)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat&logo=onnx&logoColor=white)
 ![Open3D](https://img.shields.io/badge/Open3D-2496ED?style=flat&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white)
-![Modbus TCP](https://img.shields.io/badge/Modbus_TCP-FF6600?style=flat&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-VLM_판독-4285F4?style=flat&logo=googlegemini&logoColor=white)
 ![Basler](https://img.shields.io/badge/Basler-pypylon-0078D4?style=flat&logoColor=white)
 ![RealSense](https://img.shields.io/badge/RealSense-D435-0071C5?style=flat&logo=intel&logoColor=white)
+![Modbus TCP](https://img.shields.io/badge/Modbus_TCP-pymodbus-FF6600?style=flat&logoColor=white)
+![TCP Socket](https://img.shields.io/badge/TCP_Socket-로봇_좌표-555555?style=flat)
+![HCR](https://img.shields.io/badge/한화_HCR-Rodi--Script-F37321?style=flat)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-11-003545?style=flat&logo=mariadb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-Tunnel-F38020?style=flat&logo=cloudflare&logoColor=white)
 ![NSSM](https://img.shields.io/badge/NSSM-Service-008CFF?style=flat&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white)
 ![trimesh](https://img.shields.io/badge/trimesh-4.x-green?style=flat&logoColor=white)
@@ -110,22 +121,27 @@
 <summary>상세 내용</summary>
 
 **📊 성과**
-- FastAPI **43개** API (11 REST + 32 Local API) + React/TypeScript **7탭** UI + WebSocket 실시간 (1인 풀스택)
-- 3D 빈피킹 인식률: easy **100%** / crowded **90%** / hard **60%**, 매칭 **0.4~0.6s/부품**
-- Open3D + FPFH/FGR/Colored ICP 기반 **29종** 부품 6DoF 자세 추정
-- 카카오 클라우드 VM + 6000 서버 + 공장 PC **3중 배포**, Cloudflare Tunnel (`factory.flickdone.com`) 허브 운영
-- 공장 PC **무인 자동 복구**: NSSM Windows 서비스로 web-api/sequence_service 등록, 재부팅 **55초** 내 전체 복구 검증
-- 한솔코에버 협업: sequence_service(시퀀스 런타임) + Automation 프론트엔드 메인 **머지 3회** (4/3, 4/16, 4/23)
+- **웹 플랫폼**: FastAPI API **79개 라우트**(v1 61 + 라인 MES v2 18) + React/TypeScript **9탭** UI + WebSocket 실시간 + JWT 로그인
+- **3D 빈피킹 실물 집기 성공**: 거리(Depth) 영상 인식 좌표로 협동로봇이 서로 다른 부품 3종을 **5회 중 5회** 집음 (촬영 → 인식 → 좌표 변환 → 로봇 이동 → 그리퍼)
+- **인식 모델**: Depth 영상 + CAD 형상 기반 27종 인식, 다른 날 촬영본 기준 **F1 0.64 → 0.88**, 산업용 PC에서 장당 **1.3초**(CPU)
+- **공인 시험기관 SW 시험성적서 취득**: 모니터링 응답 시간 30개 테스트 케이스 전부 3초 이내(평균 **0.010초**) · 기능 정확성 **100%**
+- **셀A 로봇 자동화**: 프린터 4대 ↔ 협동로봇 빌드플레이트 이송을 Modbus TCP 8단계 핸드셰이크 시퀀스로 운영
+- **장비 상태 감시**: 제어 API가 없는 세척기·경화기를 카메라 + VLM 화면 판독으로 감시 (215장 판독 정확도 **90.7%**) → MES 장비 이벤트로 전송
+- **공장 배포·운영**: 산업용 PC에 Windows 서비스(NSSM)로 상시 구동, 재부팅 후 자동 복구 검증, Cloudflare Tunnel로 외부 모니터링
+- 초기 6DoF 자세 추정 트랙(Open3D + FPFH + Colored ICP, 29종): easy **100%** / crowded **90%** / hard **60%** — 현재는 Depth+CAD 트랙으로 전환
 
 **🔑 핵심 기술**
-- **3D 빈피킹 L1~L6 파이프라인**: 영상취득(Basler/D435) → 전처리(Open3D) → DBSCAN 분할 → FPFH+RANSAC+(Colored) ICP 인식 + OBB SizeFilter → 그래스프(29종 DB) → Modbus TCP 전송
-- Basler Blaze-112(ToF, 640×480) + ace2(RGB, 5MP) 듀얼 카메라 eye-in-hand + RealSense D435
-- WebSocket 실시간 모니터링 + Formlabs Cloud API(읽기 전용) + Local API(프린트 제어) 이중 통합
-- MaixCAM 엣지 AI (1 TOPS NPU): 세척기/경화기 완료 감지 온디바이스 추론
-- Modbus TCP로 한화 HCR-12 + HCR-10L 협동로봇 연동 (INT16 레지스터 130~151)
-- DB 아키텍처 옵션 2c: 공장 로컬 **MariaDB 11.3** + Cloudflare Tunnel 기반 원격 접근 (설비제어는 로컬 유지로 장애 격리)
+- **빈피킹 인식 → 로봇 사슬**: Basler Blaze ToF 촬영(eye-in-hand) → Depth+CAD 추론(PointNet++ 코드북 · 검출 헤드) → 회전각 복구 → 6요소 좌표 → 장면 게이트 → 카메라→로봇 좌표 변환(3점법) → TCP 소켓(JSON) → 펜던트 Rodi-Script → 그리퍼 DO
+- **안전 장치**: 정합 파일이 없으면 소켓 서버 시작 거부, 작업영역 밖 좌표·신뢰할 수 없는 회전각 미전송, 학습 분포 밖 장면은 게이트로 차단, 펜던트 스크립트 시뮬레이터로 로봇 없이 검증
+- **3서비스 구조**: 제어(sequence_service · MariaDB) / 관측(라인 MES 도메인 · PostgreSQL) / API(web-api · SQLite) — 의존 방향 한쪽, 이벤트 발행은 논블로킹이라 실패해도 제어를 막지 않음
+- **프린터 연동**: Formlabs Cloud API(모니터링) + Local API(프린트 전송·Scene 관리) 이중 통합, Webhook 미지원이라 폴링 → WebSocket push
+- **로봇 연동**: 한화 HCR-12A(Modbus TCP 핸드셰이크) + HCR-10L(TCP 소켓 + 전동 그리퍼 DO 제어·완료 신호 3종)
+- **듀얼 카메라**: Basler Blaze-112(ToF) + ace2(5MP 컬러) 한 브라켓 정합, RealSense D435(개발·검증용), 바텀비전 홀 검출
+- **엣지·현장 신호**: 리모트 I/O(PoE · Modbus TCP), MaixCAM·OpenMV 온디바이스 판독 검증, MQTT
+- **보존 트랙**: YOLO 2D(같은 환경 mAP50 0.99였으나 다른 날 촬영본에서 일반화 실패 → Depth 전환), 6DoF Pose(L1~L6 파이프라인)
+- **장애 격리**: 로봇·프린터 실시간 제어는 공장 로컬에서 처리, 원격은 모니터링·이력 조회만
 
-**📅 기간**: 2026.02 ~ 현재 | **역할**: AI/풀스택 개발자 (단독)
+**📅 기간**: 2026.02 ~ 현재 | **역할**: Physical AI Engineer / 풀스택 개발자
 
 </details>
 
