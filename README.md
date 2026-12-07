@@ -4,11 +4,10 @@
 
 **Physical AI Engineer & AI Developer**
 
-컴퓨터공학과 데이터 과학을 전공했고, 지금은 **Computer Vision & Robotics**를 제조 공정 자동화에 적용하고 있습니다.
+컴퓨터공학과 데이터 과학을 전공했고, 지금은 **Computer Vision & Robotics**를 공부하며 제조 공정 자동화에 적용하고 있습니다.
 
 [![GitHub](https://img.shields.io/badge/GitHub-m2222n-181717?style=flat&logo=github)](https://github.com/m2222n)
 [![Email](https://img.shields.io/badge/Email-tamin214@naver.com-03C75A?style=flat&logo=naver&logoColor=white)](mailto:tamin214@naver.com)
-[![Blog](https://img.shields.io/badge/Blog-m2222n.tistory.com-FF5722?style=flat)](https://m2222n.tistory.com)
 
 </div>
 
